@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angular - Guía Educativa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Angular</h1>
+            <p class="subtitle">Framework para construir aplicaciones web modernas</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#introduccion" class="nav-link">Introducción</a></li>
+                <li><a href="#caracteristicas" class="nav-link">Características</a></li>
+                <li><a href="#trivia" class="nav-link">Trivia</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Introducción Section -->
+        <section id="introduccion" class="section intro-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">¿Qué es Angular?</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="content-grid">
+                    <div class="intro-card">
+                        <div class="icon-wrapper">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Definición</h3>
+                        <p>Angular es un framework de código abierto desarrollado por Google para crear aplicaciones web dinámicas de una sola página (SPA). Está basado en TypeScript y utiliza un enfoque basado en componentes para construir interfaces de usuario escalables y mantenibles.</p>
+                    </div>
+                    <div class="intro-card">
+                        <div class="icon-wrapper">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>¿Para qué sirve?</h3>
+                        <p>Angular se utiliza para desarrollar aplicaciones web complejas y escalables. Es ideal para crear dashboards empresariales, aplicaciones de gestión, plataformas de e-commerce, y cualquier aplicación que requiera una interfaz de usuario rica e interactiva con actualizaciones en tiempo real.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Características Section -->
+        <section id="caracteristicas" class="section features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Características y Ventajas</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Rendimiento Optimizado</h3>
+                        <p>Angular utiliza técnicas avanzadas como tree-shaking, lazy loading y compilación ahead-of-time (AOT) para garantizar aplicaciones rápidas y eficientes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🧩</div>
+                        <h3>Arquitectura basada en Componentes</h3>
+                        <p>Permite crear aplicaciones modulares y reutilizables mediante componentes independientes que encapsulan lógica y presentación.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📦</div>
+                        <h3>TypeScript Integrado</h3>
+                        <p>Utiliza TypeScript por defecto, proporcionando tipado estático, mejor autocompletado y detección temprana de errores.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Two-Way Data Binding</h3>
+                        <p>Sincronización automática entre el modelo y la vista, reduciendo la cantidad de código necesario para mantener la consistencia.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛠️</div>
+                        <h3>CLI Poderoso</h3>
+                        <p>Angular CLI facilita la creación, desarrollo y despliegue de aplicaciones con comandos simples y configuración automática.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Ecosistema Completo</h3>
+                        <p>Incluye routing, formularios reactivos, HTTP client, testing tools y mucho más, todo integrado en el framework.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Progressive Web Apps</h3>
+                        <p>Fácil creación de PWAs con service workers, notificaciones push y capacidades offline integradas.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>Gran Comunidad</h3>
+                        <p>Amplia comunidad de desarrolladores, extensa documentación y soporte activo de Google y la comunidad open source.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trivia Section -->
+        <section id="trivia" class="section trivia-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Trivia sobre Angular</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="trivia-container">
+                    <div class="score-board">
+                        <div class="score-item">
+                            <span class="score-label">Puntaje:</span>
+                            <span class="score-value" id="score">0</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">Pregunta:</span>
+                            <span class="score-value" id="question-number">1 / 5</span>
+                        </div>
+                    </div>
+
+                    <div class="trivia-card" id="trivia-card">
+                        <div class="question-container" id="question-container">
+                            <h3 class="question-text" id="question-text">Cargando pregunta...</h3>
+                        </div>
+                        
+                        <div class="answers-container" id="answers-container">
+                            <!-- Las respuestas se generan dinámicamente -->
+                        </div>
+
+                        <div class="feedback-container" id="feedback-container">
+                            <!-- El feedback se muestra aquí -->
+                        </div>
+
+                        <div class="trivia-actions">
+                            <button class="btn btn-primary" id="next-btn" style="display: none;">Siguiente Pregunta</button>
+                            <button class="btn btn-secondary" id="restart-btn" style="display: none;">Reiniciar Trivia</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Proyecto Educativo Angular. Desarrollado con ❤️ para aprender.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
